@@ -26,7 +26,7 @@
     <circle cx="1142" cy="140" r="8" fill="#f3f0e8" stroke="#ff4f3d" stroke-width="4"/>
 
     <g fill="#181818">
-      <text x="52" y="48" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" letter-spacing="2.4">KEVINW3I / 25.033° N · 121.565° E</text>
+      <text x="52" y="48" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" letter-spacing="2.4">KEVINW3I</text>
       <text x="48" y="151" font-family="'Helvetica Neue', Helvetica, sans-serif" font-size="92" font-weight="800" letter-spacing="-7">K/W</text>
       <text x="54" y="206" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="700" letter-spacing="2.2">BACKEND SYSTEMS · INFRASTRUCTURE · TOOLS</text>
     </g>
