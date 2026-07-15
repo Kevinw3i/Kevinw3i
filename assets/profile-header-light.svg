@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">Kevin Wei</title>
+  <desc id="desc">A warm editorial banner for a backend systems developer in Taipei.</desc>
+
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#d8d2c5" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect width="1200" height="260" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="260" fill="#f3f0e8"/>
+    <rect width="1200" height="260" fill="url(#grid)" opacity=".52"/>
+
+    <rect x="0" y="0" width="12" height="260" fill="#ff4f3d"/>
+    <path d="M742 260 902 100h298" fill="none" stroke="#181818" stroke-width="2"/>
+    <path d="M786 260 926 120h274" fill="none" stroke="#181818" stroke-width="2" opacity=".34"/>
+    <path d="M830 260 950 140h250" fill="none" stroke="#181818" stroke-width="2" opacity=".16"/>
+
+    <path d="M894 0v100l40 40h266" fill="none" stroke="#ff4f3d" stroke-width="12"/>
+    <circle cx="894" cy="52" r="9" fill="#f3f0e8" stroke="#ff4f3d" stroke-width="4"/>
+    <circle cx="1032" cy="140" r="8" fill="#f3f0e8" stroke="#ff4f3d" stroke-width="4"/>
+    <circle cx="1142" cy="140" r="8" fill="#f3f0e8" stroke="#ff4f3d" stroke-width="4"/>
+
+    <g fill="#181818">
+      <text x="52" y="48" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" letter-spacing="2.4">KEVINW3I / 25.033° N · 121.565° E</text>
+      <text x="48" y="151" font-family="'Helvetica Neue', Helvetica, sans-serif" font-size="92" font-weight="800" letter-spacing="-7">K/W</text>
+      <text x="54" y="206" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="700" letter-spacing="2.2">BACKEND SYSTEMS · INFRASTRUCTURE · TOOLS</text>
+    </g>
+
+    <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.8">
+      <text x="1042" y="39" fill="#181818">TAIPEI / UTC+8</text>
+      <text x="967" y="222" fill="#181818">自強不息 / KEEP BUILDING</text>
+    </g>
+
+    <circle cx="852" cy="44" r="5" fill="#ff4f3d"/>
+    <path d="M52 228h648" stroke="#181818" stroke-width="2"/>
+    <rect x="52" y="226" width="92" height="6" fill="#ff4f3d"/>
+  </g>
+</svg>
